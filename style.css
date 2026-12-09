@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #14171a;
+    color: #e9ecef;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body.pagina-principala {
+    background-color: #1c2b2d;
+    background-image: linear-gradient(rgba(15, 20, 25, 0.72), rgba(15, 20, 25, 0.85)), url('https://fons.grizly.club/uploads/posts/2025-06/05/1749078761003.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    min-height: 72px;
+    background-color: rgba(10, 12, 15, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    backdrop-filter: blur(8px);
+}
+
+#navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px 80px;
+}
+
+#navbar nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 17px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+#navbar nav a:hover {
+    color: #8ce99a;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+#navbar nav a.logo-link {
+    color: #69db7c;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+#navbar nav a.activ {
+    color: #69db7c;
+    background-color: rgba(105, 219, 124, 0.12);
+}
+
+.continut-principal {
+    flex: 1;
+}
+
+.titlu-rating {
+    color: #ffffff;
+    text-align: center;
+    margin: 40px 20px 28px;
+    font-size: 34px;
+    letter-spacing: 0.5px;
+}
+
+.liste-rating {
+    display: flex;
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.coloana-rating {
+    flex: 1;
+    background: rgba(18, 22, 27, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 24px 28px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.coloana-rating h2 {
+    margin: 0 0 16px 0;
+    color: #69db7c;
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.coloana-rating ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.coloana-rating li {
+    color: #f1f3f5;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 15px;
+}
+
+.coloana-rating li:last-child {
+    border-bottom: none;
+}
+
+.coloana-rating li span {
+    color: #ffd43b;
+    font-weight: 700;
+}
+
+.sectiune-alegere {
+    margin: 56px auto;
+    max-width: 1200px;
+    padding: 0 24px;
+}
+
+.sectiune-alegere h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 28px;
+}
+
+.card-alegere {
+    background-image: linear-gradient(to top, rgba(10, 12, 16, 0.92) 15%, rgba(10, 12, 16, 0.35) 100%), url('https://static.wikitide.net/thelegendofzeldawiki/4/40/OOT_poster.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    border-radius: 14px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 340px;
+    justify-content: flex-end;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.25s ease;
+}
+
+.card-alegere:hover {
+    transform: translateY(-3px);
+}
+
+.card-alegere h3 {
+    color: #ffd43b;
+    font-size: 30px;
+    margin: 0 0 12px 0;
+}
+
+.card-alegere p {
+    color: #f1f3f5;
+    font-size: 16px;
+    max-width: 680px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.pagina {
+    width: 100%;
+    max-width: 860px;
+    margin: 32px auto;
+    background: #1e2228;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.pagina h1 {
+    margin: 0;
+    padding: 24px;
+    text-align: center;
+    background: linear-gradient(135deg, #2b8a3e, #51cf66);
+    color: #0b190e;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.continut {
+    padding: 36px 44px;
+}
+
+.joc {
+    background: #252a32;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    padding: 26px;
+    margin-bottom: 32px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.joc:hover {
+    transform: translateY(-2px);
+    border-color: rgba(105, 219, 124, 0.35);
+}
+
+.joc:last-child {
+    margin-bottom: 0;
+}
+
+.joc h2 {
+    color: #ffffff;
+    margin: 0 0 16px 0;
+    font-size: 22px;
+}
+
+.joc img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.meta-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin-bottom: 14px;
+}
+
+.joc p {
+    color: #ced4da;
+    line-height: 1.65;
+    margin: 8px 0;
+}
+
+.joc b {
+    color: #f8f9fa;
+}
+
+.joc a {
+    color: #69db7c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.joc a:hover {
+    text-decoration: underline;
+}
+
+.rating {
+    display: inline-block;
+    background: rgba(255, 212, 59, 0.14);
+    border: 1px solid rgba(255, 212, 59, 0.35);
+    color: #ffd43b;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+footer {
+    margin-top: auto;
+    background: rgba(10, 12, 15, 0.95);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 20px 24px;
+    text-align: center;
+}
+
+footer p {
+    color: #adb5bd;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+footer a {
+    color: #69db7c;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer img.icon-licenta {
+    max-width: 1em;
+    max-height: 1em;
+    margin-left: 0.25em;
+    vertical-align: middle;
+    filter: invert(0.85);
+}
+
+@media (max-width: 880px) {
+    #navbar nav {
+        gap: 12px 28px;
+    }
+
+    .liste-rating {
+        flex-direction: column;
+    }
+
+    .pagina {
+        margin: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    .continut {
+        padding: 24px 18px;
+    }
+
+    .joc {
+        padding: 20px;
+    }
+
+    .card-alegere {
+        padding: 28px;
+    }
+
+    .card-alegere h3 {
+        font-size: 24px;
+    }
+}
